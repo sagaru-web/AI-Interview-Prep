@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><style>path{fill:%232563eb}@media (prefers-color-scheme:dark){path{fill:%2360a5fa}}</style><path d='M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7ZM12 1.5 16.5 6l-1.5 1.5-3-3-3 3L7.5 6 12 1.5ZM1.5 12 6 7.5l1.5 1.5-3 3 3 3-1.5 1.5L1.5 12Zm10.5 10.5L7.5 18l1.5-1.5 3 3 3-3 1.5 1.5-4.5 4.5ZM22.5 12l-4.5 4.5-1.5-1.5 3-3-3-3 1.5-1.5 4.5 4.5Z'/></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Interview Prep & Problem Solver</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['Fira Code', 'monospace'],
+            },
+            colors: {
+              // Light Theme Palette (Cooler, Softer Tones)
+              'primary': 'rgb(37 99 235)',
+              'primary-focus': 'rgb(29 78 216)',
+              'base-100': '#f8fafc',               // slate-50: Cards, panels. Very light gray.
+              'base-200': '#f1f5f9',               // slate-100: Main body background. Light gray.
+              'base-300': '#e2e8f0',               // slate-200: Borders, dividers.
+              'base-content': 'hsl(222 47% 11%)',  // slate-900: Main text for high contrast.
+              
+              // Dark Theme Palette
+              'dark-primary': 'rgb(96 165 250)',
+              'dark-primary-focus': 'rgb(59 130 246)',
+              'dark-base-100': 'hsl(222 47% 11%)',    // slate-900: For panels, cards
+              'dark-base-200': 'hsl(215 28% 17%)',    // slate-800: Main body background
+              'dark-base-300': 'hsl(215 20% 25%)',    // slate-700: Borders, hover accents
+              'dark-content': 'hsl(210 40% 98%)',     // slate-50: Text
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.16.0",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "jspdf": "https://aistudiocdn.com/jspdf@^2.5.1"
+  }
+}
+</script>
+<style>
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-base-200 dark:bg-dark-base-200">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
